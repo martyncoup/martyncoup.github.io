@@ -6,7 +6,7 @@ description: "Explore how Azure Logic Apps Standard fits into modern integration
 layout: post
 authors: ["Martyn Coupland"]
 categories: ["Azure Architecture"]
-thumbnail: "hhttps://images.unsplash.com/photo-1768055105012-4c53791b2877?q=80&w=640"
+thumbnail: "https://images.unsplash.com/photo-1768055105012-4c53791b2877?q=80&w=640"
 image: "https://images.unsplash.com/photo-1768055105012-4c53791b2877?q=80&w=1600"
 ---
 

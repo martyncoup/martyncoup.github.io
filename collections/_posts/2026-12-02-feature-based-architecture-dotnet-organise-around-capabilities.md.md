@@ -10,7 +10,7 @@ thumbnail: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=
 image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600"
 ---
 
-# Day 2 – Feature-Based Architecture in .NET: Organising Applications Around Capabilities
+# Feature-Based Architecture in .NET: Organising Applications Around Capabilities
 
 ## Introduction
 

@@ -5,9 +5,9 @@ date: 2026-12-07 07:00:00.000000000 +00:00
 description: "Explore Azure Functions hosting plans, scaling behaviours and the .NET isolated worker model, with practical examples using HTTP and Azure Queue Storage triggers."
 layout: post
 authors: ["Martyn Coupland"]
-categories: [".NET Development", "Development"]
-thumbnail: "https://images.unsplash.com/photo-1768839722988-91767bb82b10?q=80&w=640"
-image: "https://images.unsplash.com/photo-1768839722988-91767bb82b10?q=80&w=1600"
+categories: ["Azure Architecture"]
+thumbnail: "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?q=80&w=640"
+image: "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?q=80&w=1600"
 ---
 
 # Azure Functions: Choosing the Right Hosting and Execution Model

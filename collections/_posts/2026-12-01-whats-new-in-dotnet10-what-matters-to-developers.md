@@ -6,8 +6,8 @@ description: "A practical introduction to .NET 10, exploring C# 14, ASP.NET Core
 layout: post
 authors: ["Martyn Coupland"]
 categories: [".NET Development", "Development"]
-thumbnail: "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?q=80&w=640"
-image: "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?q=80&w=1600"
+thumbnail: "https://images.unsplash.com/photo-1620924049153-4d32fcbe88fe?q=80&w=640"
+image: "https://images.unsplash.com/photo-1620924049153-4d32fcbe88fe?q=80&w=1600"
 ---
 
 # What's New in .NET 10: What Actually Matters to Developers

@@ -415,14 +415,12 @@ As API ecosystems continue to grow, particularly with the emergence of AI agents
 
 An API designed for developers today should also be discoverable and consumable by the applications and agents of tomorrow.
 
-## References
+---
+
+## Further reading
 
 1. [ASP.NET Core API error handling](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api?view=aspnetcore-10.0&wt.mc_id=AZ-MVP-5004020)
 2. [Generate OpenAPI documents in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/openapi/aspnetcore-openapi?view=aspnetcore-10.0&wt.mc_id=AZ-MVP-5004020)
 3. [What's new in ASP.NET Core 10](https://learn.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-10.0?view=aspnetcore-10.0&wt.mc_id=AZ-MVP-5004020)
 4. [FluentValidation documentation](https://docs.fluentvalidation.net/)
 5. [RFC 9457 – Problem Details for HTTP APIs](https://www.rfc-editor.org/rfc/rfc9457)
-
----
-
-**Advent Calendar:** Day 3 of 24

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Building Production-Ready APIs with ASP.NET Core"
-date: 2026-12-03 07:00:00.000000000 +00:00
-description: "Building an API that works is relatively straightforward. Building one that is reliable, predictable, secure and maintainable in production requires more thought. This post explores API contracts, validation, consistent error handling, versioning and OpenAPI documentation using ASP.NET Core and .NET 10."
+title: "Resilience in .NET: Retries, Circuit Breakers and Timeouts"
+date: 2026-12-04 07:00:00.000000000 +00:00
+description: "Modern applications depend on external services and networks, which can fail. This post explores resilience patterns in .NET, including retries, circuit breakers and timeouts, to build robust applications."
 layout: post
 authors: ["Martyn Coupland"]
 categories: [".NET Development", "Development"]
@@ -442,9 +442,3 @@ It requires understanding the behaviour of your dependencies, selecting appropri
 - [Introduction to resilient app development](https://learn.microsoft.com/en-us/dotnet/core/resilience/?wt.mc_id=AZ-MVP-5004020)
 - [Microsoft.Extensions.Http.Resilience API reference](https://learn.microsoft.com/en-us/dotnet/api/microsoft.extensions.http.resilience?wt.mc_id=AZ-MVP-5004020)
 - [Test HTTP resilience with Microsoft Dev Proxy](https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/how-to/test-dotnet-http-resilience?wt.mc_id=AZ-MVP-5004020)
-
----
-
-**Advent Calendar: Day 4 of 24**
-
-Tomorrow we'll continue exploring modern .NET development with another practical topic from the .NET and Azure ecosystem.

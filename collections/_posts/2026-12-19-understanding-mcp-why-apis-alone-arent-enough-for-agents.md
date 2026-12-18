@@ -6,8 +6,8 @@ description: "Explore the Model Context Protocol (MCP), how it connects AI agent
 layout: post
 authors: ["Martyn Coupland"]
 categories: ["AI and Intelligent Applications"]
-thumbnail: "https://images.unsplash.com/photo-1758691736804-4e88c52ad58b?q=80&w=640"
-image: "https://images.unsplash.com/photo-1758691736804-4e88c52ad58b?q=80&w=1600"
+thumbnail: "https://images.unsplash.com/photo-1659782229445-19a69f10f6d8?q=80&w=640"
+image: "https://images.unsplash.com/photo-1659782229445-19a69f10f6d8?q=80&w=1600"
 ---
 
 # Understanding MCP: Why APIs Alone Aren't Enough for AI Agents

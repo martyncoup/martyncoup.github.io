@@ -40,61 +40,61 @@ I've organised the series into four themes, each building on the previous one.
 
 We'll start with the foundations of modern application development, looking at the tools and architectural approaches that help build production-ready applications.
 
-1. What's New in .NET 10: What Actually Matters to Developers
+1. [What's New in .NET 10: What Actually Matters to Developers](https://blog.m12d.com/blog/2026-12-01-whats-new-in-dotnet10-what-matters-to-developers/)
 
-2. Feature-Based Architecture in .NET: Organising Applications Around Capabilities
+2. [Feature-Based Architecture in .NET: Organising Applications Around Capabilities](https://blog.m12d.com/blog/2026-12-02-feature-based-architecture-dotnet-organise-around-capabilities.md/)
 
-3. Building Production-Ready APIs with ASP.NET Core
+3. [Building Production-Ready APIs with ASP.NET Core](https://blog.m12d.com/blog/2026-12-03-building-production-ready-apis-dotnet.md/)
 
-4. Resilience in .NET: Retries, Circuit Breakers and Timeouts
+4. [Resilience in .NET: Retries, Circuit Breakers and Timeouts](https://blog.m12d.com/blog/2026-12-04-resilience-in-dotnet-retries-breakers-timeouts/)
 
-5. Observability in .NET: Making Distributed Applications Understandable
+5. [Observability in .NET: Making Distributed Applications Understandable](https://blog.m12d.com/blog/2026-12-05-observability-in-dotnet-making-distributed-understandable/)
 
-6. Securing .NET APIs with Microsoft Entra ID
+6. [Securing .NET APIs with Entra ID](https://blog.m12d.com/blog/2026-12-06-securing-dotnet-apis-with-entra/)
 
 ### Week 2: Azure Integration PaaS
 
 With the application foundations established, we'll move into distributed systems and enterprise integration.
 
-7. Azure Functions: Choosing the Right Hosting and Execution Model
+7. [Azure Functions: Choosing the Right Hosting and Execution Model](https://blog.m12d.com/blog/2026-12-07-choosing-the-right-hosting-and-execution-model/)
 
-8. Azure Service Bus: Designing Reliable Messaging Between Systems
+8. [Azure Service Bus: Designing Reliable Messaging Between Systems](https://blog.m12d.com/blog/2026-12-08-azure-service-bus-designing-reliable-messaging/)
 
-9. Event Grid vs Service Bus: Understanding the Difference
+9. [Event Grid vs Service Bus: Understanding the Difference](https://blog.m12d.com/blog/2026-12-09-event-grid-vs-service-bus-understanding-the-difference/)
 
-10. Azure Logic Apps: When to Use Low-Code Integration in an Engineering Platform
+10. [Azure Logic Apps: When to Use Low-Code Integration in an Engineering Platform](https://blog.m12d.com/blog/2026-12-10-azure-logic-apps-when-to-use-low-code-integration-in-a-platform/)
 
-11. Hybrid Integration: Connecting Azure to On-Premises Systems
+11. [Hybrid Integration: Connecting Azure to On-Premises Systems](https://blog.m12d.com/blog/2026-12-11-hybrid-integration-connecting-azure-to-on-premises-systems/)
 
-12. Choosing the Right Azure Integration Service: A Practical Architecture Guide
+12. [Choosing the Right Azure Integration Service: A Practical Architecture Guide](https://blog.m12d.com/blog/2026-12-12-choosing-the-right-azure-integration-service/)
 
 ### Week 3: API management and governance
 
 APIs are increasingly central to how organisations connect systems, expose capabilities and enable innovation. This week explores the platforms and practices needed to manage them effectively.
 
-13. Azure API Management: More Than Just an API Gateway
+13. [Azure API Management: More Than Just an API Gateway](https://blog.m12d.com/blog/2026-12-13-azure-api-management-more-than-just-an-api-gateway/)
 
-14. Azure API Management Policies: Building Security and Governance into Your APIs
+14. [Azure API Management Policies: Building Reusable API Capabilities](https://blog.m12d.com/blog/2026-12-14-azure-api-management-policies-building-reusable-capabilities/)
 
-15. Azure API Center: Building an Enterprise API Inventory
+15. [Azure API Center: Building an Enterprise API Inventory](https://blog.m12d.com/blog/2026-12-15-azure-api-center-building-an-enterprise-api-inventory/)
 
-16. API Lifecycle Management: From Design to Retirement
+16. [API Lifecycle Management: From Design to Retirement](https://blog.m12d.com/blog/2026-12-16-api-lifecycle-management-design-to-retirement/)
 
-17. Deploying Azure API Management with Infrastructure as Code
+17. [Infrastructure as Code for Azure API Management](https://blog.m12d.com/blog/2026-12-17-infrastructure-as-code-for-azure-api-management/)
 
-18. Building an API Developer Experience with Azure API Center
+18. [Azure API Center: Improving the API Developer Experience](https://blog.m12d.com/blog/2026-12-18-azure-api-center-improving-api-developer-experience/)
 
 ### Week 4: AI, MCP and the future of integration
 
 We'll finish by looking at one of the most interesting developments in application and integration architecture: making enterprise capabilities accessible to AI agents.
 
-19. Understanding MCP: Why APIs Alone Aren't Enough for AI Agents
+19. [Understanding MCP: Why APIs Alone Aren't Enough for AI Agents](https://blog.m12d.com/blog/2026-12-19-understanding-mcp-why-apis-alone-arent-enough-for-agents/)
 
-20. Turning Existing REST APIs into MCP Tools with Azure API Management
+20. [Turning Existing REST APIs into MCP Tools with Azure API Management](https://blog.m12d.com/blog/2026-12-20-turning-existing-rest-apis-into-mcp-tools-with-azure-api-management/)
 
-21. Azure API Center: Creating an Enterprise MCP Server Registry
+21. [Azure API Center: Creating an Enterprise MCP Server Registry](https://blog.m12d.com/blog/2026-12-21-azure-api-center-creating-an-enterprise-mcp-server-registry/)
 
-22. Securing MCP Servers: Authentication, Authorisation and Governance
+22. [Securing MCP Servers: Authentication, Authorisation and Governance](https://blog.m12d.com/blog/2026-12-22-securing-mcp-servers-authentication-authorisation-governance/)
 
 23. Managing AI Agent Consumption: Observability, Rate Limits and Cost Control
 

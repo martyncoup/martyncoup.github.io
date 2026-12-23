@@ -155,7 +155,7 @@ Rate limits should be designed around the actual service capacity and business r
 
 ## Introducing AI FinOps
 
-AI consumption introduces a new dimension to cloud financial management.
+AI consumption introduces a new dimension to cloud financial management. This is commonly known as token economics in the context of AI workloads, or "tokenomics" for short.
 
 Traditional API workloads are often measured through infrastructure, compute and data transfer costs.
 

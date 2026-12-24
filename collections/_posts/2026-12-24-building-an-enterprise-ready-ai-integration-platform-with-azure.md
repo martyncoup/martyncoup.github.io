@@ -1,6 +1,6 @@
 ---
 layout: post
-    title: "Managing AI Agent Consumption: Observability, Rate Limits and Cost Control"
+title: "Managing AI Agent Consumption: Observability, Rate Limits and Cost Control"
 date: 2026-12-24 07:00:00.000000000 +00:00
 description: "Bring together .NET, REST APIs, MCP, Azure API Management and Azure API Center to build a secure, governed and observable enterprise AI integration platform."
 layout: post

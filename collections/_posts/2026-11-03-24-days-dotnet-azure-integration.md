@@ -96,9 +96,9 @@ We'll finish by looking at one of the most interesting developments in applicati
 
 22. [Securing MCP Servers: Authentication, Authorisation and Governance](https://blog.m12d.com/blog/2026-12-22-securing-mcp-servers-authentication-authorisation-governance/)
 
-23. Managing AI Agent Consumption: Observability, Rate Limits and Cost Control
+23. [Managing AI Agent Consumption: Observability, Rate Limits and Cost Control](https://blog.m12d.com/blog/2026-12-23-managing-ai-agent-consumption-observing-limits-cost-control/)
 
-24. Building an Enterprise-Ready AI Integration Platform with Azure
+24. [Building an Enterprise-Ready AI Integration Platform with Azure](https://blog.m12d.com/blog/2026-12-24-building-an-enterprise-ready-ai-integration-platform-with-azure/)
 
 ## Practical engineering, not just theory
 

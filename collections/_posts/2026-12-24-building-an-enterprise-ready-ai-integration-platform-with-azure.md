@@ -10,27 +10,6 @@ thumbnail: "https://images.unsplash.com/photo-1725258080098-727051947997?q=80&w=
 image: "https://images.unsplash.com/photo-1725258080098-727051947997?q=80&w=1600"
 ---
 
----
-
-title: "Building an Enterprise-Ready AI Integration Platform with Azure"
-date: 2026-12-24
-description: "Bring together .NET, REST APIs, MCP, Azure API Management and Azure API Center to build a secure, governed and observable enterprise AI integration platform."
-categories:
-
-- Azure Integration
-- Architecture
-- API Management
-  tags:
-- Azure
-- .NET
-- MCP
-- Azure API Management
-- Azure API Center
-- AI Architecture
-- Enterprise Integration
-
----
-
 # Building an Enterprise-Ready AI Integration Platform with Azure
 
 Over the last 24 days, I've explored different aspects of modern .NET development and Azure integration.

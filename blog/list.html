@@ -1,0 +1,22 @@
+---
+layout: default
+title: "blog"
+heading: "Blog"
+permalink: /blog/
+---
+
+{% include heading.html heading=page.heading %}
+
+<main class="py-6">
+  {% for post in site.posts limit: site.paginate %}
+  <div class="mb-12">
+    {% include summary.html post=post %}
+  </div>
+  {% endfor %}
+</main>
+
+{% if site.posts.size > site.paginate %}
+  <nav class="border-t border-gray-200 py-4" aria-label="Pagination">
+    <a class="text-green-800 hover:text-blue-800" href="{{ site.paginate_path | replace: ':num', 2 | relative_url }}" rel="next">Next</a>
+  </nav>
+{% endif %}

@@ -2,7 +2,10 @@
 layout: default
 ---
 
-{% include heading.html heading=page.title description=page.description align="center" date=page.date %}
+<div class="reading-progress" aria-hidden="true"></div>
+<script defer src="{{ '/assets/js/reading-progress.js' | relative_url }}"></script>
+
+{% include heading.html heading=page.title description=page.description align="center" date=page.date post=page %}
 
 {% if page.authors %}
   <div class="flex flex-col pb-3 md:hidden">

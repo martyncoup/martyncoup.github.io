@@ -19,7 +19,9 @@
           {% endfor %}
         </div>
       {% endif %}
-      <div class="text-sm font-medium text-gray-700">{{ post.date | date_to_long_string }}</div>
+      <div class="text-sm font-medium text-gray-700">
+        {{ post.date | date_to_long_string }} &middot; {% include reading-time.html post=post %}
+      </div>
     </div>
 
     <a href="{{ post.url | relative_url }}" class="hover:text-green-400">

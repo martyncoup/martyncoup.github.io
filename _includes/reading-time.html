@@ -1,0 +1,6 @@
+{%- assign reading_minutes = include.post.reading_time | plus: 0 -%}
+{%- if reading_minutes < 1 -%}
+  {%- assign word_count = include.post.content | markdownify | strip_html | number_of_words -%}
+  {%- assign reading_minutes = word_count | plus: 199 | divided_by: 200 | at_least: 1 -%}
+{%- endif -%}
+{{- reading_minutes }} min read

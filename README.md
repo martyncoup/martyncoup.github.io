@@ -65,6 +65,19 @@ To build the theme.
 bundle exec jekyll build
 ```
 
+### Reading time and pagination
+
+Post reading time is estimated at 200 words per minute, rounded up to at least
+one minute. To override the estimate, add a positive whole number of minutes to
+a post's front matter:
+
+```yaml
+reading_time: 5
+```
+
+Set `paginate` in `_config.yml` to change how many posts appear on each home
+page.
+
 ## Deployment
 
 ### Netlify

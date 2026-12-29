@@ -4,10 +4,29 @@ layout: default
 
 {% include heading.html heading=page.heading %}
 
-<main class="py-6">
-  {% for post in site.posts %}
-  <div class="mb-12">
-    {% include summary.html post=post %}
-  </div>
-  {% endfor %}
-</main>
+<div class="flex flex-col md:flex-row py-6">
+  <main class="w-full md:w-9/12">
+    {% for post in paginator.posts %}
+      <div class="mb-12">
+        {% include summary.html post=post %}
+      </div>
+    {% endfor %}
+    {% include paginator.html %}
+  </main>
+
+  <aside class="w-full md:w-3/12 md:pl-6">
+    <h2 class="text-xl font-semibold mb-4">Categories</h2>
+    <ul>
+      {% assign categories = site.categories | sort %}
+      {% for category in categories %}
+        {% assign category_url = category[0] | slugify | prepend: '/category/' | append: '/' %}
+        <li class="mb-2">
+          <a class="flex justify-between hover:text-green-400" href="{{ category_url | relative_url }}">
+            <span>{{ category[0] }}</span>
+            <span class="ml-2 text-gray-700">{{ category[1].size }}</span>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </aside>
+</div>

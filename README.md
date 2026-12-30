@@ -89,6 +89,28 @@ and are shown newest first. The RSS feed at `/feed.xml` contains the 20 most
 recent posts. Set `url` and `baseurl` in `_config.yml` for the deployment
 address so that feed links point to the correct site.
 
+## Pre-deployment checks
+
+The GitHub Pages workflow runs the JavaScript tests, builds the site, then
+checks the generated HTML before deployment. The generated-site check verifies
+local links and fragments, image `alt` attributes, document language, and
+accessible names for links, buttons, and form controls. Featured images are
+treated as decorative unless a post sets `image_alt` in its front matter.
+
+Run the same checks locally after building the site:
+
+```bash
+npm test
+bundle exec jekyll build
+npm run check:site
+```
+
+For GitHub Pages project sites, pass the deployment base path to the site check:
+
+```bash
+npm run check:site -- --baseurl "/repository-name"
+```
+
 ## Deployment
 
 ### Netlify

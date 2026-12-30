@@ -2,6 +2,10 @@
   "name": "jekyll-atlantic",
   "version": "1.0.0",
   "description": "A Jekyll Tailwind starter blog",
+  "scripts": {
+    "test": "node --test",
+    "check:site": "node scripts/check-site.js"
+  },
   "dependencies": {
     "@tailwindcss/typography": "^0.4.1",
     "autoprefixer": "^10.2.6",
@@ -12,5 +16,8 @@
     "tailwindcss": "^2.2.4"
   },
   "author": "rob@zerostatic.io",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "parse5": "^7.3.0"
+  }
 }

@@ -1,5 +1,4 @@
 ---
-
 layout: post
 title: "Presenting at Microsoft Build"
 date: "2021-05-13 08:56:15.000000000 +00:00"
@@ -10,8 +9,6 @@ image: "https://images.unsplash.com/photo-1593153041370-5ebf6b82886a?q=80&w=1600
 ---
 
 I am pleased to announce I am presenting at Microsoft Build 2021. The event runs between May 25th - 27th.
-
-![](/content/images/2021/05/thumbnail_CON045.jpg)
 
 This year, I will be presenting with Justin Yoo, who is a Senior Cloud Advocate at Microsoft. We will both be hosting a [Connection Zone](https://mybuild.microsoft.com/sessions/deb38cba-5a05-4ed5-bee6-902900494c3b) session.
 

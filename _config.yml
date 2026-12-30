@@ -27,7 +27,7 @@ logo:
 seo:
   meta_twitter_site: "@mrcoups"
   meta_twitter_creator: "@mrcoups"
-  meta_og_image: "https://www.zerostatic.io/theme/jekyll-atlantic/jekyll-atlantic-screenshot.png"
+  meta_og_image: assets/images/logo/m12d-og-image-1200x630.png
 
 plugins:
   - jekyll-environment-variables

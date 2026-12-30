@@ -3,7 +3,7 @@ layout: default
 ---
 
 <div class="reading-progress" aria-hidden="true"></div>
-<script defer src="{{ '/assets/js/reading-progress.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/reading-progress.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
 {% include heading.html heading=page.title description=page.description align="center" date=page.date post=page %}
 

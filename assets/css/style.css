@@ -21,7 +21,8 @@
   .logo {
     h2 {
       strong {
-        @apply text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500 mb-2;
+        @apply mb-2;
+        color: #1455F5;
         font-weight: inherit;
         font-style: normal;
       }

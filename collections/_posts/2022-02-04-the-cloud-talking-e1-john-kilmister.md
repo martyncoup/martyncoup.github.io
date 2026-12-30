@@ -1,5 +1,4 @@
 ---
-
 layout: post
 title: "The Cloud Talking - E1 - John Kilmister"
 date: "2022-02-04 16:08:49.000000000 +00:00"
@@ -13,7 +12,7 @@ Launching the new podcast which gets you closer to members of the cloud communit
 
 The Cloud Talking is a podcast aimed at getting you closer to members of the community, talking about their career journey, the community, and a guest topic. We start each episode by asking "What do you tell your non-techie friends and family what you do?".
 
-Head over to [Anchor](https://anchor.fm/thecloudtalking/episodes/Serverless-and-Sandwich-Years-with-John-Kilmister-e1dp550) to see the episode on your favourite podcast app or listen directly from my [blog](https://blog.m12d.com/the-cloud-talking/).
+Head over to [Anchor](https://anchor.fm/thecloudtalking/episodes/Serverless-and-Sandwich-Years-with-John-Kilmister-e1dp550) to see the episode on your favourite podcast app.
 
 John Kilmister is a Software engineer, blogger, and speaker that enjoys exploring new technologies to solve real-world problems.
 
@@ -21,8 +20,7 @@ A certified Azure Solutions Architect with a background in e-commerce companies
 
 You can find John on [Twitter](https://twitter.com/johnkilmister) and his blog [blueboxes.co.uk](https://blueboxes.co.uk)
 
-References
-----------
+## References
 
 [Online Mini Hack](https://onlineminihack.github.io/)
 

@@ -7,8 +7,10 @@
 
     {% include meta.html %}
 
+    <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <link rel="icon" href="{{ '/favicon.png' | relative_url }}">
     <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }} RSS feed" href="{{ '/feed.xml' | absolute_url }}">
     <script defer data-domain="blog.m12d.com" src="https://www.statfa.st/tracker.js"></script>
   </head>
   <body class="page {{page.bodyClass}}">

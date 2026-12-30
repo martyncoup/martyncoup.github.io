@@ -1,0 +1,16 @@
+---
+layout: default
+title: Search
+permalink: /search/
+---
+
+{% include heading.html heading=page.title %}
+
+<main class="search-page pb-6 md:pb-12">
+  <label for="search-query" class="block font-medium mb-2">Search posts</label>
+  <input id="search-query" type="search" autocomplete="off" placeholder="Search titles, categories and posts">
+  <p id="search-status" class="mt-4" role="status" aria-live="polite">Enter a search term to find posts.</p>
+  <noscript>Search requires JavaScript. Browse the <a href="{{ '/blog/' | relative_url }}">blog</a> instead.</noscript>
+  <ul id="search-results" class="mt-6"></ul>
+</main>
+<script defer src="{{ '/assets/js/search.js' | relative_url }}" data-index="{{ '/search-index.json' | relative_url }}"></script>

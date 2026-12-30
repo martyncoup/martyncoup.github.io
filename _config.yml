@@ -1,6 +1,8 @@
-baseurl: "https://blog.m12d.com/"
+url: "https://blog.m12d.com"
+baseurl: ""
 permalink: pretty
 title: "Martyn Coupland"
+description: "Insights on .NET development, software engineering, DevOps and technology leadership."
 collections_dir: collections
 markdown: kramdown
 highlighter: rouge

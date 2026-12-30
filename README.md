@@ -78,6 +78,17 @@ reading_time: 5
 Set `paginate` in `_config.yml` to change how many posts appear on each home
 page.
 
+### Reader features
+
+The theme follows the reader's system preference until they choose light or
+dark mode. Their choice is stored in the browser.
+
+Search runs in the browser against a generated index of published post titles,
+descriptions, categories, and content. Related posts share at least one category
+and are shown newest first. The RSS feed at `/feed.xml` contains the 20 most
+recent posts. Set `url` and `baseurl` in `_config.yml` for the deployment
+address so that feed links point to the correct site.
+
 ## Deployment
 
 ### Netlify

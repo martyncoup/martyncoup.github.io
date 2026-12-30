@@ -1,0 +1,27 @@
+{% assign related_count = 0 %}
+{% capture related_posts %}
+  {% for related in site.posts %}
+    {% if related.url != page.url %}
+      {% assign shared_categories = 0 %}
+      {% for category in related.categories %}
+        {% if page.categories contains category %}
+          {% assign shared_categories = shared_categories | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+      {% if shared_categories > 0 %}
+        <li class="mb-4">
+          <a class="related-post-link" href="{{ related.url | relative_url }}">{{ related.title | escape }}</a>
+          <span class="text-sm text-gray-600 block">{{ related.date | date_to_long_string }}</span>
+        </li>
+        {% assign related_count = related_count | plus: 1 %}
+        {% if related_count == 3 %}{% break %}{% endif %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% if related_count > 0 %}
+  <section class="py-6 mt-6 border-t-2" aria-labelledby="related-posts-heading">
+    <h2 id="related-posts-heading" class="text-2xl font-semibold mb-4">Related posts</h2>
+    <ul>{{ related_posts }}</ul>
+  </section>
+{% endif %}

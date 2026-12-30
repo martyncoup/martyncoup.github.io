@@ -29,6 +29,10 @@ Here is a list of my upcoming and previous speaking engagements, where possible 
 
 - 27th February - [The Tech Sessions](https://www.eventbrite.co.uk/e/the-tech-sessions-deep-dives-aviations-tech-lessons-llm-architecture-tickets-1219078660089) - Navigating the Intersection of Aviation and Technology
 
+## November 2024
+
+- 13th November - [.NET Conf 2024](https://learn.microsoft.com/en-us/shows/dotnet-conf-2024/centrally-managing-your-dotnet-apis-with-azure-api-center) - Centrally Managing Your .NET APIs with Azure API Center
+
 ## January 2024
 
 - [Azure Thames Valley](https://www.meetup.com/Azure-Thames-Valley/)
